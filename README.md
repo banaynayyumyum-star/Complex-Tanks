@@ -5,10 +5,19 @@
 
 ## Overview
 
-## Features
+## The Maths Behind The Game
 
-## Documentation
+## Built With
+**C#**
+**Raylib-cs**
+**System.Numerics**
 
-## Screenshot
+## How to play
 
-## Development log
+### Controls
+| Action | Player 1 | Player 2 |
+| ----- | ----- | ----- |
+| **Move Forward** | W | Up Arrow |
+| **Move Backward** | S | Down Arrow |
+| **Rotate left** | A | Left Arrow |
+| **Rotate Right** | D | Right Arrow |
